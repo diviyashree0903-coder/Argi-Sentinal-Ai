@@ -1,0 +1,12 @@
+{
+  "name": "AgriSentinel AI",
+  "short_name": "AgriSentinel",
+  "description": "Crop health monitoring for smallholder farms",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#101b15",
+  "theme_color": "#143d29",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
